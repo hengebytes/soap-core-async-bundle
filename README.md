@@ -60,10 +60,5 @@ readonly class SoapHeaderRequestModifier implements RequestModifierInterface
     {
         return $request->webService === 'YourServiceName' && $request->subService === 'YourSubServiceName';
     }
-
-    public static function getPriority(): int
-    {
-        return 0;
-    }
 }
 ```
